@@ -4,7 +4,7 @@ Pet911 pairs a Flutter app for pet owners with an Angular ERP for veterinary tea
 
 ## Mobile app
 
-The Flutter app includes pet profiles, QR code scanning, maps, and appointment scheduling. It uses Neon Auth for sign-in and is configured to connect to the Pet911 backend.
+The Flutter app includes pet profiles, QR code scanning, maps, and appointment scheduling. The Pet911 backend handles sign-in and issues the session tokens the app uses to make authenticated API requests.
 
 ## Veterinary ERP
 
